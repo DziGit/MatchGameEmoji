@@ -17,9 +17,7 @@ namespace MatchGame
 {
     using System.Windows.Threading;
 
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
+  
     public partial class MainWindow : Window
     {
         readonly DispatcherTimer timer = new DispatcherTimer();
@@ -45,18 +43,20 @@ namespace MatchGame
                 timeTextBlock.Text = timeTextBlock.Text += " - Play again?";
             }
         }
-
+        /// <summary>
+        /// 🦘
+        /// </summary>
         private void SetUpGame()
         {
             List<string> animalEmoji = new List<string>()
             {
-                "🐙", "🐙",
+                "🐙", "🐙", 
                 "🐡", "🐡",
                 "🐘", "🐘",
                 "🐳", "🐳",
                 "🐪", "🐪",
                 "🦕", "🦕",
-                "🦘", "🦘",
+                "🚒", "🚒",
                 "🦔", "🦔",
             };
 
